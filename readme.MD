@@ -41,10 +41,12 @@ https://www.reddit.com/r/{subreddit}.json
 
 ## How to run
 
-live demo:
+live demo: https://oliwier-dev.github.io/subreddit-finder/
 
 ## Notes
 
 - This project is frontend-only.
 - Data is not stored, so everything resets on refresh.
 - It is focused on API + DOM practice, not full production error handling yet.
+
+https://roadmap.sh/projects/reddit-client
